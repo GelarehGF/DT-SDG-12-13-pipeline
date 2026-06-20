@@ -98,7 +98,5 @@ If you use this code or data, please cite the paper (see `CITATION.cff`).
 ## License
 
 Code released under the MIT License (see `LICENSE`). The underlying corpus is not included and remains subject to publishers' copyright.
-
-## Generative AI statement
-
-A large language model was used (1) as an analytical instrument for outcome-phrase extraction and (2) as a drafting aid. It was not used to generate or alter empirical data; all numerical results derive from the computational pipeline. The authors verified all model-assisted content.
+## Authors
+After Paper Acceptance.
