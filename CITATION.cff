@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the following work."
+title: "DT-SDG-12-13-pipeline: Knowledge-Structure Network Analysis of Digital Transformation and SDGs 12–13"
+authors:
+  - family-names: Farhadian
+    given-names: Gelareh
+  - family-names: Saeedi
+preferred-citation:
+  type: article
+  title: "Two Autonomous Domains: Digital Transformation Research on Sustainable Production (SDG 12) and Climate Action (SDG 13) as a Weakly-Coupled, Content-Differentiated Knowledge System"
+  authors:
+    - family-names: Farhadian
+      given-names: Gelareh
+    - family-names: Saeedi
+  year: 2026
+repository-code: "https://github.com/GelarehGF/DT-SDG-12-13-pipeline"
+license: MIT

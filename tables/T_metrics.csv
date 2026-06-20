@@ -1,0 +1,7 @@
+Metric,SDG12,SDG13,Ratio
+Eigenvector centrality (mean),0.0611,0.0391,1.565
+Betweenness centrality (mean),0.0153,0.0128,1.192
+Internal subgraph density,0.0719,0.1156,0.622
+Clustering coefficient (mean),0.2887,0.4252,0.679
+Connected components,3.0,4.0,0.75
+Mean degree,8.0099,7.8393,1.022

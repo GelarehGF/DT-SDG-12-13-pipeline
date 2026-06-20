@@ -1,0 +1,6 @@
+paper_id,doi,sdg_focus
+SDG12-01,,SDG12
+SDG12-02,,SDG12
+# ... (fill in the DOI for each of the 297 included documents)
+# paper_id values must match the .docx filenames used in CORPUS_DIR
+SDG13-01,,SDG13
